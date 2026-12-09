@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Apache Cassandra TOS 7 Docker application.
+# File name MUST be: cassandra.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra 是运行在您的 TerraMaster NAS 单个容器中的分布式 NoSQL 数据库（宽列存储），基于官方 cassandra Docker Hub 容器镜像打包（Apache-2.0）。这是单节点部署，没有复制或冗余；数据保存在应用数据文件夹中，无需外部数据库。它没有网页界面：应用程序通过 CQL 客户端或驱动程序连接。身份验证已禁用且协议未加密，因此任何能访问该端口的人都拥有完整的读、写和删除权限：请仅在可信局域网中使用，切勿暴露到互联网。它是 Java 应用程序，内存占用较高（堆上限为 1 GB）。首次下载约 168 MB。"
+
+[zh-hk]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra 是運行在您的 TerraMaster NAS 單個容器中的分散式 NoSQL 資料庫（寬欄儲存），基於官方 cassandra Docker Hub 容器映像打包（Apache-2.0）。這是單節點部署，沒有複寫或冗餘；資料保存在應用程式資料夾中，無需外部資料庫。它沒有網頁介面：應用程式透過 CQL 用戶端或驅動程式連接。身分驗證已停用且協定未加密，因此任何能存取該連接埠的人都擁有完整的讀、寫和刪除權限：請僅在可信區域網路中使用，切勿暴露到網際網路。它是 Java 應用程式，記憶體占用較高（堆積上限為 1 GB）。首次下載約 168 MB。"
+
+[en-us]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra is a distributed NoSQL database (wide-column store) in a single container on your TerraMaster NAS, packaged from the official cassandra Docker Hub container image (Apache-2.0). This is a single-node deployment with no replication or redundancy; data is stored in the app data folder and no external database is needed. There is no web interface: applications connect with a CQL client or driver. Authentication is disabled and the protocol is unencrypted, so anyone who can reach the port has full read, write and delete access: use it only on a trusted LAN and never expose it to the internet. It is a Java application with high memory use (heap capped at 1 GB). First download about 168 MB."
+
+[ko-kr]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra는 TerraMaster NAS의 단일 컨테이너에서 실행되는 분산 NoSQL 데이터베이스(와이드 컬럼 스토어)로, 공식 cassandra Docker Hub 컨테이너 이미지(Apache-2.0)로 패키징되었습니다. 복제나 이중화가 없는 단일 노드 배포이며, 데이터는 앱 데이터 폴더에 저장되고 외부 데이터베이스가 필요 없습니다. 웹 인터페이스는 없으며 애플리케이션은 CQL 클라이언트나 드라이버로 연결합니다. 인증이 비활성화되어 있고 프로토콜이 암호화되지 않아 포트에 접근할 수 있는 누구나 읽기, 쓰기, 삭제 권한을 모두 가집니다. 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 메모리 사용량이 많은 Java 애플리케이션입니다(힙 상한 1 GB). 첫 다운로드 약 168 MB."
+
+[ja-jp]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra は、TerraMaster NAS 上の単一コンテナで動作する分散 NoSQL データベース（ワイドカラムストア）で、公式 cassandra Docker Hub コンテナイメージ（Apache-2.0）からパッケージ化されています。レプリケーションも冗長性もない単一ノード構成で、データはアプリデータフォルダに保存され、外部データベースは不要です。Web インターフェースはなく、アプリケーションは CQL クライアントまたはドライバで接続します。認証は無効でプロトコルは暗号化されていないため、ポートに到達できる誰もが読み取り・書き込み・削除の全権限を持ちます。信頼できる LAN でのみ使用し、インターネットには決して公開しないでください。メモリ使用量の大きい Java アプリケーションです（ヒープ上限 1 GB）。初回ダウンロード約 168 MB。"
+
+[de-de]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra ist eine verteilte NoSQL-Datenbank (Wide-Column-Store) in einem einzigen Container auf Ihrem TerraMaster NAS, paketiert aus dem offiziellen cassandra Docker-Hub-Container-Image (Apache-2.0). Dies ist eine Einzelknoten-Bereitstellung ohne Replikation oder Redundanz; die Daten liegen im App-Datenordner und es ist keine externe Datenbank nötig. Es gibt keine Weboberfläche: Anwendungen verbinden sich mit einem CQL-Client oder -Treiber. Die Authentifizierung ist deaktiviert und das Protokoll unverschlüsselt, sodass jeder, der den Port erreicht, volle Lese-, Schreib- und Löschrechte hat: nur in einem vertrauenswürdigen LAN verwenden und niemals ins Internet exponieren. Es ist eine Java-Anwendung mit hohem Speicherverbrauch (Heap auf 1 GB begrenzt). Erster Download ca. 168 MB."
+
+[fr-fr]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra est une base de données NoSQL distribuée (magasin à colonnes larges) dans un seul conteneur sur votre NAS TerraMaster, empaquetée à partir de l'image de conteneur officielle cassandra de Docker Hub (Apache-2.0). Il s'agit d'un déploiement à nœud unique, sans réplication ni redondance ; les données sont stockées dans le dossier de données de l'application et aucune base externe n'est requise. Il n'y a pas d'interface web : les applications se connectent avec un client ou un pilote CQL. L'authentification est désactivée et le protocole n'est pas chiffré, donc toute personne pouvant atteindre le port dispose d'un accès complet en lecture, écriture et suppression : à utiliser uniquement sur un LAN de confiance et ne jamais l'exposer à internet. C'est une application Java gourmande en mémoire (tas plafonné à 1 Go). Premier téléchargement environ 168 Mo."
+
+[it-it]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra è un database NoSQL distribuito (wide-column store) in un singolo container sul tuo NAS TerraMaster, pacchettizzato dall'immagine container ufficiale cassandra di Docker Hub (Apache-2.0). È una distribuzione a nodo singolo senza replica né ridondanza; i dati sono salvati nella cartella dati dell'app e non serve un database esterno. Non c'è interfaccia web: le applicazioni si collegano con un client o driver CQL. L'autenticazione è disabilitata e il protocollo non è cifrato, quindi chiunque possa raggiungere la porta ha pieno accesso in lettura, scrittura e cancellazione: usalo solo su una LAN fidata e non esporlo mai a internet. È un'applicazione Java con elevato uso di memoria (heap limitato a 1 GB). Primo download circa 168 MB."
+
+[es-es]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra es una base de datos NoSQL distribuida (almacén de columnas anchas) en un único contenedor en su NAS TerraMaster, empaquetada desde la imagen de contenedor oficial cassandra de Docker Hub (Apache-2.0). Es una instalación de un solo nodo, sin replicación ni redundancia; los datos se guardan en la carpeta de datos de la aplicación y no se necesita una base de datos externa. No hay interfaz web: las aplicaciones se conectan con un cliente o controlador CQL. La autenticación está desactivada y el protocolo no está cifrado, así que cualquiera que alcance el puerto tiene acceso completo de lectura, escritura y borrado: úselo solo en una LAN de confianza y nunca lo exponga a internet. Es una aplicación Java con alto consumo de memoria (montón limitado a 1 GB). Primera descarga de unos 168 MB."
+
+[hu-hu]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Az Apache Cassandra egy elosztott NoSQL adatbázis (széles oszlopos tároló) egyetlen konténerben a TerraMaster NAS-án, a hivatalos cassandra Docker Hub konténerképből csomagolva (Apache-2.0). Ez egypontos telepítés replikáció és redundancia nélkül; az adatok az alkalmazás adatkönyvtárában tárolódnak, külső adatbázis nem szükséges. Nincs webes felület: az alkalmazások CQL klienssel vagy illesztőprogrammal csatlakoznak. A hitelesítés le van tiltva és a protokoll titkosítatlan, így aki eléri a portot, teljes olvasási, írási és törlési jogosultsággal rendelkezik: csak megbízható LAN-on használja, és soha ne tegye ki az internetnek. Nagy memóriahasználatú Java alkalmazás (a heap 1 GB-ra korlátozva). Első letöltés kb. 168 MB."
+
+[pl-pl]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra to rozproszona baza danych NoSQL (magazyn szerokokolumnowy) w jednym kontenerze na Twoim NAS TerraMaster, spakowana z oficjalnego obrazu kontenera cassandra z Docker Hub (Apache-2.0). Jest to wdrożenie jednwęzłowe bez replikacji i redundancji; dane są przechowywane w folderze danych aplikacji i nie jest potrzebna zewnętrzna baza danych. Nie ma interfejsu WWW: aplikacje łączą się klientem lub sterownikiem CQL. Uwierzytelnianie jest wyłączone, a protokół nieszyfrowany, więc każdy, kto dotrze do portu, ma pełny dostęp do odczytu, zapisu i usuwania: używaj tylko w zaufanej sieci LAN i nigdy nie wystawiaj do internetu. To aplikacja Java o dużym zużyciu pamięci (sterta ograniczona do 1 GB). Pierwsze pobranie ok. 168 MB."
+
+[tr-tr]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra, TerraMaster NAS'ınızda tek bir kapsayıcıda çalışan dağıtık bir NoSQL veritabanıdır (geniş sütunlu depo) ve resmi cassandra Docker Hub kapsayıcı görüntüsünden paketlenmiştir (Apache-2.0). Çoğaltma veya yedeklilik olmayan tek düğümlü bir kurulumdur; veriler uygulama veri klasöründe saklanır ve harici veritabanı gerekmez. Web arayüzü yoktur: uygulamalar bir CQL istemcisi veya sürücüsüyle bağlanır. Kimlik doğrulama devre dışıdır ve protokol şifresizdir, bu nedenle porta ulaşabilen herkes tam okuma, yazma ve silme erişimine sahiptir: yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın. Bellek kullanımı yüksek bir Java uygulamasıdır (yığın 1 GB ile sınırlı). İlk indirme yaklaşık 168 MB."
+
+[ru-ru]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra — распределённая NoSQL база данных (ширококолоночное хранилище) в одном контейнере на вашем NAS TerraMaster, упакованная из официального контейнерного образа cassandra с Docker Hub (Apache-2.0). Это одноузловая установка без репликации и резервирования; данные хранятся в папке данных приложения, внешняя база данных не нужна. Веб-интерфейса нет: приложения подключаются через CQL-клиент или драйвер. Аутентификация отключена, а протокол не шифруется, поэтому любой, кто может достичь порта, имеет полный доступ на чтение, запись и удаление: используйте только в доверенной локальной сети и никогда не публикуйте в интернет. Это Java-приложение с высоким потреблением памяти (куча ограничена 1 ГБ). Первая загрузка около 168 МБ."
+
+[pt-pt]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "O Apache Cassandra é uma base de dados NoSQL distribuída (armazenamento de colunas largas) num único contentor no seu NAS TerraMaster, empacotada a partir da imagem de contentor oficial cassandra do Docker Hub (Apache-2.0). É uma instalação de nó único, sem replicação nem redundância; os dados ficam na pasta de dados da aplicação e não é necessária uma base de dados externa. Não há interface web: as aplicações ligam-se com um cliente ou controlador CQL. A autenticação está desativada e o protocolo não é cifrado, pelo que quem alcançar a porta tem acesso total de leitura, escrita e eliminação: use apenas numa LAN de confiança e nunca o exponha à internet. É uma aplicação Java com elevado consumo de memória (heap limitado a 1 GB). Primeiro download de cerca de 168 MB."
+
+[cs-cz]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra je distribuovaná NoSQL databáze (širokosloupcové úložiště) v jediném kontejneru na vašem NAS TerraMaster, zabalená z oficiálního kontejnerového obrazu cassandra z Docker Hub (Apache-2.0). Jde o jednoblokové nasazení bez replikace a redundance; data jsou uložena ve složce dat aplikace a není potřeba externí databáze. Není zde webové rozhraní: aplikace se připojují klientem nebo ovladačem CQL. Ověřování je vypnuté a protokol nešifrovaný, takže kdokoli, kdo dosáhne na port, má plný přístup ke čtení, zápisu i mazání: používejte pouze v důvěryhodné síti LAN a nikdy nevystavujte internetu. Je to aplikace v Javě s vysokou spotřebou paměti (halda omezena na 1 GB). První stažení asi 168 MB."
+
+[da-dk]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra er en distribueret NoSQL-database (wide-column store) i en enkelt container på din TerraMaster NAS, pakket fra det officielle cassandra Docker Hub-containerimage (Apache-2.0). Det er en enkelt-node installation uden replikering eller redundans; data gemmes i appens datamappe, og der er ikke brug for en ekstern database. Der er ingen webgrænseflade: applikationer forbinder med en CQL-klient eller -driver. Godkendelse er deaktiveret, og protokollen er ukrypteret, så enhver, der kan nå porten, har fuld læse-, skrive- og sletteadgang: brug den kun på et betroet LAN, og udstil den aldrig på internettet. Det er en Java-applikation med højt hukommelsesforbrug (heap begrænset til 1 GB). Første download ca. 168 MB."
+
+[nl-nl]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra is een gedistribueerde NoSQL-database (wide-column store) in één container op uw TerraMaster NAS, verpakt vanuit de officiële cassandra Docker Hub-containerimage (Apache-2.0). Het is een installatie met één knooppunt, zonder replicatie of redundantie; gegevens staan in de gegevensmap van de app en er is geen externe database nodig. Er is geen webinterface: toepassingen verbinden met een CQL-client of -driver. Authenticatie is uitgeschakeld en het protocol is onversleuteld, dus iedereen die de poort kan bereiken heeft volledige lees-, schrijf- en verwijdertoegang: gebruik het alleen op een vertrouwd LAN en stel het nooit bloot aan internet. Het is een Java-toepassing met hoog geheugengebruik (heap begrensd tot 1 GB). Eerste download ongeveer 168 MB."
+
+[nb-no]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra er en distribuert NoSQL-database (wide-column store) i én container på din TerraMaster NAS, pakket fra det offisielle cassandra Docker Hub-containerbildet (Apache-2.0). Det er en enkelt-node installasjon uten replikering eller redundans; data lagres i appens datamappe, og ingen ekstern database er nødvendig. Det finnes ikke noe webgrensesnitt: applikasjoner kobler til med en CQL-klient eller -driver. Autentisering er deaktivert og protokollen ukryptert, så alle som kan nå porten har full lese-, skrive- og slettetilgang: bruk den kun på et pålitelig LAN, og eksponer den aldri mot internett. Det er en Java-applikasjon med høyt minnebruk (heap begrenset til 1 GB). Første nedlasting ca. 168 MB."
+
+[sv-se]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra är en distribuerad NoSQL-databas (wide-column store) i en enda container på din TerraMaster NAS, paketerad från den officiella cassandra Docker Hub-containerbilden (Apache-2.0). Det är en installation med en enda nod utan replikering eller redundans; data lagras i appens datamapp och ingen extern databas behövs. Det finns inget webbgränssnitt: program ansluter med en CQL-klient eller drivrutin. Autentisering är inaktiverad och protokollet okrypterat, så alla som kan nå porten har full läs-, skriv- och raderingsåtkomst: använd den endast på ett betrott LAN och exponera den aldrig mot internet. Det är ett Java-program med hög minnesanvändning (heap begränsad till 1 GB). Första nedladdning ca 168 MB."
+
+[el-gr]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Η Apache Cassandra είναι μια κατανεμημένη βάση δεδομένων NoSQL (αποθήκευση ευρέων στηλών) σε ένα μόνο κοντέινερ στο TerraMaster NAS σας, συσκευασμένη από την επίσημη εικόνα κοντέινερ cassandra του Docker Hub (Apache-2.0). Είναι εγκατάσταση ενός κόμβου χωρίς αναπαραγωγή ή πλεονασμό· τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων της εφαρμογής και δεν χρειάζεται εξωτερική βάση δεδομένων. Δεν υπάρχει διεπαφή ιστού: οι εφαρμογές συνδέονται με πελάτη ή πρόγραμμα οδήγησης CQL. Ο έλεγχος ταυτότητας είναι απενεργοποιημένος και το πρωτόκολλο ακρυπτογράφητο, οπότε όποιος φτάσει στη θύρα έχει πλήρη πρόσβαση ανάγνωσης, εγγραφής και διαγραφής: χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε ποτέ στο διαδίκτυο. Είναι εφαρμογή Java με υψηλή χρήση μνήμης (σωρός περιορισμένος σε 1 GB). Πρώτη λήψη περίπου 168 MB."
+
+[ro-ro]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra este o bază de date NoSQL distribuită (stocare cu coloane largi) într-un singur container pe NAS-ul dvs. TerraMaster, împachetată din imaginea oficială de container cassandra de pe Docker Hub (Apache-2.0). Este o instalare cu un singur nod, fără replicare sau redundanță; datele sunt stocate în folderul de date al aplicației și nu este necesară o bază de date externă. Nu există interfață web: aplicațiile se conectează cu un client sau driver CQL. Autentificarea este dezactivată și protocolul necriptat, astfel încât oricine poate ajunge la port are acces complet de citire, scriere și ștergere: folosiți-l doar într-un LAN de încredere și nu-l expuneți niciodată la internet. Este o aplicație Java cu consum ridicat de memorie (heap limitat la 1 GB). Prima descărcare de aproximativ 168 MB."
+
+[th-th]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra เป็นฐานข้อมูล NoSQL แบบกระจาย (ที่เก็บข้อมูลแบบคอลัมน์กว้าง) ในคอนเทนเนอร์เดียวบน TerraMaster NAS ของคุณ บรรจุจากอิมเมจคอนเทนเนอร์ cassandra อย่างเป็นทางการของ Docker Hub (Apache-2.0) เป็นการติดตั้งแบบโหนดเดียว ไม่มีการทำซ้ำหรือความซ้ำซ้อน ข้อมูลถูกเก็บในโฟลเดอร์ข้อมูลของแอป และไม่ต้องการฐานข้อมูลภายนอก ไม่มีอินเทอร์เฟซเว็บ: แอปพลิเคชันเชื่อมต่อด้วยไคลเอนต์หรือไดรเวอร์ CQL การรับรองความถูกต้องถูกปิดใช้งานและโปรโตคอลไม่ได้เข้ารหัส ดังนั้นใครก็ตามที่เข้าถึงพอร์ตได้จะมีสิทธิ์อ่าน เขียน และลบอย่างเต็มที่: ใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น และอย่าเปิดสู่อินเทอร์เน็ต เป็นแอปพลิเคชัน Java ที่ใช้หน่วยความจำสูง (ฮีปจำกัดที่ 1 GB) ดาวน์โหลดครั้งแรกประมาณ 168 MB"
+
+[vi-vn]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra là cơ sở dữ liệu NoSQL phân tán (kho cột rộng) trong một vùng chứa duy nhất trên NAS TerraMaster của bạn, được đóng gói từ hình ảnh vùng chứa cassandra chính thức của Docker Hub (Apache-2.0). Đây là triển khai một nút duy nhất, không sao chép hay dự phòng; dữ liệu được lưu trong thư mục dữ liệu của ứng dụng và không cần cơ sở dữ liệu bên ngoài. Không có giao diện web: các ứng dụng kết nối bằng máy khách hoặc trình điều khiển CQL. Xác thực bị tắt và giao thức không được mã hóa, vì vậy bất kỳ ai truy cập được cổng đều có toàn quyền đọc, ghi và xóa: chỉ sử dụng trên LAN đáng tin cậy và không bao giờ đưa ra internet. Đây là ứng dụng Java dùng nhiều bộ nhớ (heap giới hạn 1 GB). Tải xuống lần đầu khoảng 168 MB."
+
+[id-id]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra adalah basis data NoSQL terdistribusi (penyimpanan kolom lebar) dalam satu kontainer di NAS TerraMaster Anda, dikemas dari citra kontainer resmi cassandra di Docker Hub (Apache-2.0). Ini adalah pemasangan simpul tunggal tanpa replikasi atau redundansi; data disimpan di folder data aplikasi dan tidak memerlukan basis data eksternal. Tidak ada antarmuka web: aplikasi terhubung dengan klien atau driver CQL. Autentikasi dinonaktifkan dan protokol tidak terenkripsi, sehingga siapa pun yang dapat menjangkau port memiliki akses baca, tulis, dan hapus penuh: gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Ini adalah aplikasi Java dengan penggunaan memori tinggi (heap dibatasi 1 GB). Unduhan pertama sekitar 168 MB."
+
+[ar-sa]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra هي قاعدة بيانات NoSQL موزعة (مخزن أعمدة عريضة) في حاوية واحدة على جهاز TerraMaster NAS الخاص بك، مُجمّعة من صورة حاوية cassandra الرسمية على Docker Hub (Apache-2.0). هذا نشر بعقدة واحدة دون نسخ متماثل أو تكرار؛ تُحفظ البيانات في مجلد بيانات التطبيق ولا حاجة إلى قاعدة بيانات خارجية. لا توجد واجهة ويب: تتصل التطبيقات بعميل أو مشغّل CQL. المصادقة معطلة والبروتوكول غير مشفر، لذا فإن أي شخص يستطيع الوصول إلى المنفذ لديه صلاحيات كاملة للقراءة والكتابة والحذف: استخدمه فقط على شبكة محلية موثوقة ولا تعرضه أبدًا للإنترنت. إنه تطبيق Java عالي استهلاك الذاكرة (الكومة محدودة بـ 1 غيغابايت). التنزيل الأول حوالي 168 ميغابايت."
+
+[he-il]
+name = "Apache Cassandra"
+auth = "__PUBLISHER__"
+descript = "Apache Cassandra היא מסד נתונים NoSQL מבוזר (אחסון עמודות רחבות) במיכל אחד על ה-TerraMaster NAS שלך, ארוזה מתמונת המיכל הרשמית cassandra של Docker Hub (Apache-2.0). זוהי התקנה של צומת יחיד ללא שכפול או יתירות; הנתונים נשמרים בתיקיית הנתונים של האפליקציה ולא נדרש מסד נתונים חיצוני. אין ממשק אינטרנט: יישומים מתחברים באמצעות לקוח או מנהל התקן CQL. האימות מושבת והפרוטוקול אינו מוצפן, כך שכל מי שיכול להגיע לפורט מקבל גישה מלאה לקריאה, כתיבה ומחיקה: השתמש בו רק ב-LAN מהימן ולעולם אל תחשוף אותו לאינטרנט. זהו יישום Java עם שימוש גבוה בזיכרון (הערימה מוגבלת ל-1 GB). הורדה ראשונה כ-168 MB."

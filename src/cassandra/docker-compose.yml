@@ -1,0 +1,78 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Apache Cassandra image (cassandra on
+    # Docker Hub, the Docker Official Image),
+    # version-pinned to 5.0.9 for amd64 and arm64
+    # (verified from the registry index), not
+    # latest. A distributed NoSQL database
+    # (wide-column store) in one container. This is
+    # a single-node deployment: no replication, no
+    # redundancy and no external database is needed.
+    image: cassandra:5.0.9
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # The TOS data folder is Cassandra's data
+      # directory (/var/lib/cassandra, the image's
+      # declared volume): all keyspaces and tables
+      # live here. Mounting the TOS data folder
+      # keeps the data across restarts and upgrades;
+      # back it up with the rest of the NAS data.
+      # An empty folder is safe: the image
+      # entrypoint chowns it to the cassandra user
+      # and first start initialises a fresh node
+      # (verified live).
+      - /Volume1/DockerAppData/__APP_ID__/data:/var/lib/cassandra
+    # CQL native protocol port only (9042 inside
+    # the container). There is no web interface:
+    # applications connect with a CQL client or
+    # driver. The gossip (7000/7001), JMX (7199)
+    # and Thrift (9160) ports the image exposes are
+    # not published, so this stays a single-node
+    # deployment that cannot join a cluster.
+    ports:
+      - "18193:9042"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Cassandra is a Java application with high
+      # memory use. Left unset, the image sizes the
+      # heap from the host memory (up to half of
+      # it), which is too much for a NAS, so the
+      # heap is capped at 1 GB here (the image's
+      # cassandra-env.sh honours MAX_HEAP_SIZE and
+      # MAX_DIRECT_MEMORY_SIZE; verified live).
+      # Total memory use is higher than the heap
+      # alone.
+      - MAX_HEAP_SIZE=1G
+      - MAX_DIRECT_MEMORY_SIZE=512M
+    # Authentication is disabled (the image default
+    # AllowAllAuthenticator / AllowAllAuthorizer,
+    # verified in the image's cassandra.yaml) and
+    # no credential is packaged: enabling password
+    # authentication would create the well-known
+    # default superuser, so instead anyone who can
+    # reach the port has full read, write and
+    # delete access. The protocol is unencrypted,
+    # so use it only on a trusted LAN and never
+    # expose it to the internet (see the .lang,
+    # disclosed in all 26 languages).
+    healthcheck:
+      # TCP probe of the CQL native port over bash
+      # /dev/tcp (the image ships no curl/wget/nc;
+      # bash is present). The native port only
+      # accepts connections once the node has
+      # finished starting. Verified live: exit 0
+      # against the running server, exit 1 against
+      # a wrong port.
+      test: ["CMD-SHELL", "bash -c 'exec 3<>/dev/tcp/127.0.0.1/9042'"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 120s
+
+x-app-meta:
+  web:
+    port: 18193
+    protocol: http
