@@ -13,17 +13,24 @@ services:
     image: cassandra:5.0.9
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image entrypoint chowns
+    # the data directory to the cassandra user and
+    # drops to it; made explicit here. The TOS
+    # installer chowns the data folder to this user.
+    # Boot check must confirm the entrypoint tolerates
+    # running unprivileged (chown step).
+    user: "cassandra"
+    # The TOS data folder is Cassandra's data
+    # directory (/var/lib/cassandra, the image's
+    # declared volume): all keyspaces and tables
+    # live here. Mounting the TOS data folder
+    # keeps the data across restarts and upgrades;
+    # back it up with the rest of the NAS data.
+    # An empty folder is safe: the image
+    # entrypoint chowns it to the cassandra user
+    # and first start initialises a fresh node
+    # (verified live).
     volumes:
-      # The TOS data folder is Cassandra's data
-      # directory (/var/lib/cassandra, the image's
-      # declared volume): all keyspaces and tables
-      # live here. Mounting the TOS data folder
-      # keeps the data across restarts and upgrades;
-      # back it up with the rest of the NAS data.
-      # An empty folder is safe: the image
-      # entrypoint chowns it to the cassandra user
-      # and first start initialises a fresh node
-      # (verified live).
       - /Volume1/DockerAppData/__APP_ID__/data:/var/lib/cassandra
     # CQL native protocol port only (9042 inside
     # the container). There is no web interface:
